@@ -1,0 +1,851 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #080e19;
+  color: #eaf0fa;
+}
+
+button {
+  font: inherit;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+}
+
+.sidebar {
+  width: 260px;
+  min-height: 100vh;
+  background: #0c1524;
+  border-right: 1px solid #1e2b40;
+  padding: 28px 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 55px;
+}
+
+.brand-logo {
+  width: 43px;
+  height: 43px;
+  border: 1px solid #65a9ed;
+  color: #65a9ed;
+  display: grid;
+  place-items: center;
+  font-size: 27px;
+  font-weight: bold;
+  border-radius: 8px;
+}
+
+.brand h2 {
+  font-size: 14px;
+  letter-spacing: 1px;
+  margin: 0 0 5px;
+}
+
+.brand span,
+.nav-label,
+.eyebrow,
+.card-label {
+  color: #7890ad;
+  font-size: 10px;
+  letter-spacing: 1.6px;
+}
+
+.nav-label {
+  margin: 0 0 16px 10px;
+}
+
+nav {
+  display: grid;
+  gap: 8px;
+}
+
+.nav-item {
+  border: 0;
+  border-radius: 6px;
+  padding: 13px 12px;
+  text-align: left;
+  color: #9aacc3;
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  gap: 13px;
+  align-items: center;
+  font-size: 12px;
+}
+
+.nav-item:hover,
+.nav-item.active {
+  background: #172941;
+  color: #72b7ff;
+}
+
+.nav-item span {
+  font-size: 17px;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+  color: #83c9a4;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.sidebar-bottom small {
+  display: block;
+  margin-top: 12px;
+  color: #61738c;
+}
+
+.status-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  background: #55c58b;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.main {
+  flex: 1;
+  padding: 0 42px;
+  max-width: 1500px;
+}
+
+.topbar {
+  height: 70px;
+  border-bottom: 1px solid #1e2b40;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #8295ae;
+  font-size: 10px;
+  letter-spacing: 1.2px;
+}
+
+.online {
+  color: #66c997;
+}
+
+.welcome {
+  padding: 65px 0 55px;
+  border-bottom: 1px solid #1e2b40;
+}
+
+.welcome h1 {
+  font-size: clamp(27px, 4vw, 43px);
+  font-weight: 500;
+  margin: 17px 0 12px;
+}
+
+.welcome p {
+  color: #8fa5bf;
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin: 40px 0 20px;
+}
+
+.section-heading h2 {
+  margin: 8px 0 0;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.date {
+  color: #71849d;
+  font-size: 11px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 17px;
+}
+
+.info-card {
+  background: #101d30;
+  border: 1px solid #243650;
+  border-radius: 9px;
+  padding: 23px;
+  min-height: 175px;
+}
+
+.card-icon {
+  display: block;
+  color: #68adf1;
+  font-size: 23px;
+  margin-bottom: 19px;
+}
+
+.info-card h3 {
+  font-size: 16px;
+  margin: 10px 0;
+  font-weight: 500;
+}
+
+.info-card p {
+  color: #8296af;
+  font-size: 12px;
+}
+
+.mission-panel {
+  margin-top: 25px;
+  padding: 30px;
+  border: 1px solid #294365;
+  border-radius: 9px;
+  background: linear-gradient(110deg, #12243a, #0c1727);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.mission-panel h2 {
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.mission-panel p {
+  color: #9aacc3;
+  font-size: 13px;
+  line-height: 1.7;
+  max-width: 550px;
+}
+
+.orbit {
+  width: 105px;
+  height: 105px;
+  border: 1px solid #579bdc;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #7dbaff;
+  box-shadow: 0 0 30px #3276b533;
+  flex-shrink: 0;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+footer {
+  margin: 45px 0 25px;
+  color: #647993;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+footer span {
+  color: #65a9ed;
+  padding: 0 8px;
+}
+
+@media (max-width: 850px) {
+  .sidebar {
+    width: 205px;
+    padding: 20px 10px;
+  }
+
+  .main {
+    padding: 0 22px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .app {
+    display: block;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .brand {
+    margin-bottom: 25px;
+  }
+
+  .sidebar-bottom {
+    margin-top: 25px;
+  }
+
+  .main {
+    padding: 0 16px;
+  }
+
+  .mission-panel {
+    align-items: flex-start;
+  }
+
+  .orbit {
+    display: none;
+  }
+}
+
+/* ===== ORION DIVISIONS ===== */
+
+.division-section {
+  margin-top: 65px;
+}
+
+.division-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.division-card {
+  background: #101d30;
+  border: 1px solid #263c58;
+  border-radius: 10px;
+  padding: 25px;
+  transition: 0.25s ease;
+}
+
+.division-card:hover {
+  border-color: #55aaff;
+  transform: translateY(-4px);
+}
+
+.division-status {
+  display: inline-block;
+  color: #70baff;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  margin-bottom: 18px;
+}
+
+.division-card h3 {
+  font-size: 17px;
+  margin-bottom: 12px;
+}
+
+.division-card p {
+  color: #91a5bd;
+  font-size: 13px;
+  line-height: 1.7;
+  min-height: 45px;
+}
+
+.progress-track {
+  height: 5px;
+  background: #26364c;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 20px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #55aaff;
+  border-radius: 10px;
+  transition: width 0.4s ease;
+}
+
+.division-card small {
+  display: block;
+  color: #8297b0;
+  margin-top: 10px;
+  font-size: 11px;
+}
+
+.clock {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 5px;
+}
+
+.clock strong {
+  color: #ffffff;
+  font-size: 17px;
+}
+
+.clock span {
+  color: #8297b0;
+  font-size: 12px;
+}
+
+.next-step {
+  margin-top: 40px;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 1000px) {
+  .division-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .division-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .clock {
+    align-items: flex-start;
+  }
+}
+
+/* ===== NAVIGATION ET PAGES ===== */
+
+.division-card {
+  cursor: pointer;
+}
+
+.module-page {
+  padding-top: 75px;
+}
+
+.module-page h1 {
+  font-size: clamp(30px, 4vw, 48px);
+  margin-top: 20px;
+  max-width: 850px;
+}
+
+.module-description {
+  color: #91a5bd;
+  line-height: 1.8;
+  max-width: 750px;
+  margin-top: 18px;
+  margin-bottom: 35px;
+}
+
+.module-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 22px;
+  background: #101d30;
+  border: 1px solid #263c58;
+  border-radius: 10px;
+  margin-bottom: 55px;
+}
+
+.module-notice > span {
+  color: #55aaff;
+  font-size: 24px;
+}
+
+.module-notice strong {
+  color: #70baff;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.module-notice p {
+  color: #91a5bd;
+  font-size: 13px;
+  margin-top: 8px;
+  line-height: 1.6;
+}
+
+/* ===== ORION MOBILE NAVIGATION ===== */
+
+@media (max-width: 850px) {
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+    padding: 18px 16px;
+  }
+
+  .brand {
+    margin-bottom: 20px;
+  }
+
+  nav {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .nav-item {
+    padding: 12px 10px;
+  }
+
+  .sidebar-bottom {
+    margin-top: 18px;
+  }
+}
+/* ===== ORION MOBILE : EN-TÊTE ===== */
+
+@media (max-width: 600px) {
+  .topbar {
+    height: auto;
+    min-height: 65px;
+    padding: 14px 0;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 9px;
+    font-size: 9px;
+  }
+
+  .topbar span {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .online {
+    font-size: 9px;
+  }
+
+  .welcome {
+    padding: 38px 0 35px;
+  }
+
+  .welcome h1 {
+    font-size: 29px;
+    line-height: 1.25;
+  }
+
+  .welcome p {
+    font-size: 12px;
+    letter-spacing: 1.5px;
+  }
+}
+
+/* ===== ORION MOBILE : CARTES ===== */
+
+@media (max-width: 600px) {
+  .cards {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .info-card {
+    min-height: auto;
+    padding: 22px;
+    border-radius: 12px;
+  }
+
+  .card-icon {
+    font-size: 25px;
+    margin-bottom: 14px;
+  }
+
+  .info-card h3 {
+    font-size: 17px;
+  }
+
+  .info-card p {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .division-section {
+    margin-top: 45px;
+  }
+
+  .division-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+    margin-top: 20px;
+  }
+
+  .division-card {
+    padding: 22px;
+    border-radius: 12px;
+  }
+
+  .division-card h3 {
+    font-size: 18px;
+  }
+
+  .division-card p {
+    font-size: 13px;
+    min-height: auto;
+    line-height: 1.7;
+  }
+}
+
+/* ===== ORION MOBILE : PANNEAUX DE MISSION ===== */
+
+@media (max-width: 600px) {
+  .mission-panel {
+    margin-top: 20px;
+    padding: 22px 18px;
+    border-radius: 12px;
+    gap: 12px;
+  }
+
+  .mission-panel h2 {
+    font-size: 20px;
+    line-height: 1.4;
+    margin: 12px 0;
+  }
+
+  .mission-panel p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .section-heading {
+    margin: 32px 0 18px;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .section-heading h2 {
+    font-size: 19px;
+    line-height: 1.4;
+  }
+
+  .date {
+    font-size: 9px;
+    text-align: right;
+  }
+
+  footer {
+    margin: 35px 0 20px;
+    font-size: 9px;
+    line-height: 1.8;
+  }
+}
+
+/* ===== ORION MOBILE : ACADEMY ===== */
+
+@media (max-width: 600px) {
+  .module-page {
+    padding-top: 38px;
+  }
+
+  .module-page h1 {
+    font-size: 29px;
+    line-height: 1.3;
+  }
+
+  .module-description {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .module-notice {
+    padding: 18px;
+    gap: 12px;
+    margin-bottom: 35px;
+  }
+
+  .module-notice strong {
+    font-size: 10px;
+    line-height: 1.6;
+  }
+
+  .academy-article {
+    margin-top: 20px;
+  }
+
+  .academy-article > h2 {
+    font-size: 27px;
+    line-height: 1.3;
+  }
+
+  .article-intro {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .article-section {
+    padding: 20px 0;
+  }
+
+  .article-section h3,
+  .article-vocabulary h3 {
+    font-size: 18px;
+  }
+
+  .article-section p {
+    font-size: 14px;
+    line-height: 1.9;
+  }
+
+  .article-banner {
+    padding: 18px;
+  }
+
+  .back-button {
+    margin-bottom: 28px;
+  }
+}
+
+/* ===== ORION MOBILE : LECTURE SCIENTIFIQUE ===== */
+
+@media (max-width: 600px) {
+  .article-vocabulary {
+    margin-top: 32px;
+  }
+
+  .vocabulary-row {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    padding: 16px 0;
+  }
+
+  .vocabulary-row strong {
+    font-size: 14px;
+  }
+
+  .vocabulary-row p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .article-sources {
+    margin-top: 30px;
+    padding: 18px;
+  }
+
+  .article-sources p,
+  .article-sources small {
+    font-size: 12px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+  }
+
+  .academy-article,
+  .module-page {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+}
+/* ===== ORION MOBILE : LECTURE SCIENTIFIQUE ===== */
+@media (max-width: 600px) {
+  .article-vocabulary {
+    margin-top: 32px;
+  }
+
+  .vocabulary-row {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    padding: 16px 0;
+  }
+
+  .vocabulary-row strong {
+    font-size: 14px;
+  }
+
+  .vocabulary-row p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .article-sources {
+    margin-top: 30px;
+    padding: 18px;
+  }
+
+  .article-sources p,
+  .article-sources small {
+    font-size: 12px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+  }
+
+  .academy-article,
+  .module-page {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+}
+/* ===== ORION MOBILE : BOUTONS TACTILES ===== */
+@media (max-width: 600px) {
+  .nav-item {
+    min-height: 46px;
+    padding: 12px 10px;
+    font-size: 12px;
+  }
+
+  .back-button {
+    min-height: 46px;
+    padding: 12px 18px;
+    font-size: 13px;
+  }
+
+  .division-card {
+    cursor: pointer;
+  }
+}
+/* ===== ORION ACADEMY : OBJECTIFS ===== */
+.article-objectives {
+  background: #101d30;
+  border: 1px solid #263c58;
+  border-left: 4px solid #55aaff;
+  border-radius: 8px;
+  padding: 24px;
+  margin: 30px 0 40px;
+}
+
+.article-objectives h3 {
+  color: #70baff;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  margin-bottom: 18px;
+}
+
+.article-objectives ul {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.article-objectives li {
+  color: #a9bdd3;
+  font-size: 13px;
+  line-height: 1.9;
+  padding: 4px 0;
+}
+
+@media (max-width: 600px) {
+  .article-objectives {
+    padding: 18px;
+    margin: 24px 0 32px;
+  }
+
+  .article-objectives li {
+    font-size: 12px;
+  }
+}
+/* ===== ORION ACADEMY : ILLUSTRATIONS ===== */
+
+.article-image {
+  margin: 35px 0;
+  text-align: center;
+}
+
+.article-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+  border: 1px solid #263c58;
+}
+
+.article-image p {
+  color: #8298b2;
+  font-size: 12px;
+  margin-top: 12px;
+  font-style: italic;
+}
