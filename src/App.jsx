@@ -205,6 +205,7 @@ const divisions = [
 
 function App() {
   const [active, setActive] = useState('Vue générale');
+  const [showHome, setShowHome] = useState(true);
   const [clock, setClock] = useState(new Date());
   const [selectedArticle, setSelectedArticle] = useState(null);
   useEffect(() => {
@@ -229,19 +230,27 @@ function App() {
 
   const module = modules[active];
 
-  return (
+return (
+  showHome ? (
+    <div className="orion-home">
+      <div className="home-content">
+        <button onClick={() => setShowHome(false)}>
+          ENTRER DANS L'AGENCE <span>→</span>
+        </button>
+      </div>
+    </div>
+  ) : (
     <div className="app">
       <aside className="sidebar">
-        <div className="brand">
-          <div className="brand-logo">O</div>
+        <div className="sidebar-top">
+          <span className="sidebar-logo">◈</span>
           <div>
-            <h2>PROJECT ORION</h2>
-            <span>SPACE AGENCY</span>
+            <strong>PROJECT ORION</strong>
+            <small>AGENCE SPATIALE</small>
           </div>
         </div>
 
         <div className="nav-label">CENTRE DE COMMANDEMENT</div>
-
         <nav>
           {sections.map((section) => (
             <button
@@ -548,6 +557,7 @@ function App() {
         </footer>
       </main>
     </div>
+    )
   );
 }
 
